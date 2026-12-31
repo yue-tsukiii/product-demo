@@ -5,6 +5,8 @@ description: Plan, create or critique product demo videos (产品演示、发布
 
 # Product Demo
 
+For a new film or a substantial redesign, apply the three [story, visual and direction systems](references/film-systems.md) together. Plan one row per beat, linking a viewer question to visible product evidence, layout, camera, movement and a sound cue or intentional silence. Test a key interaction and its result before committing to the full render. For a focused revision, revisit only the affected decisions.
+
 Follow the requested scope. For critique, identify where the viewer loses the action and propose a concrete cut. For a storyboard, stop at the shot plan. For a finished video, continue through rendering and review.
 
 For critique alone, start with [review passes](references/critique.md). After writing the story, define a [visual system](references/visual-systems.md) across opening, action and result. See [Folio](examples/folio/guide.md) for an example with a reproducible artwork generator. Use [art direction](references/art-direction.md) before laying out the keyframes and [motion](references/motion.md) when setting timing. Apply [export review](references/critique.md) before delivery. For a concrete timed example and its limits see [Field Notes](examples/field-notes.md). The example renderer is optional and specific to that fictional product.
