@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Demo"
+  short_description: "Turn one product workflow into a clear short video"
+  default_prompt: "Use $product-demo to show one real product workflow in a short, silent-first video."
