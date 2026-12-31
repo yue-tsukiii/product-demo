@@ -1,0 +1,6 @@
+/* Chrome often falls back to a thin weight for system CJK families. Name the heavy cut directly. */
+@font-face {
+  font-family: "Heavy CJK";
+  src: local("FZLTTHK--GBK1-0"), local("NotoSansSC-Black"), local("NotoSansCJKsc-Black"), local("SourceHanSansSC-Heavy"), local("HiraginoSansGB-W6"), local("PingFangSC-Semibold"), local("MicrosoftYaHei-Bold");
+  font-weight: 100 900;
+}

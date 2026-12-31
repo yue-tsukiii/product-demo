@@ -5,11 +5,22 @@ description: Plan, create or critique product demo videos (产品演示、发布
 
 # Product Demo
 
-For a new film or a substantial redesign, apply the three [story, visual and direction systems](references/film-systems.md) together. Plan one row per beat, linking a viewer question to visible product evidence, layout, camera, movement and a sound cue or intentional silence. Test a key interaction and its result before committing to the full render. For a focused revision, revisit only the affected decisions.
+A finished film must pass two tests: a viewer can retell what changed, and any frame looks designed. Most weak results fail the second because the look was left as adjectives. For a new film, work in this order.
+
+1. **Story.** Find the task, the obstacle and the visible proof ([screenwriting](references/screenwriting.md)).
+2. **Look.** Study three real launch films and write a drawable picture brief ([look](references/look.md)). This brief is the plan. Do not also write the separate plans that older references describe. Do not skip this or replace it with a list of adjectives.
+3. **Build.** Start from the Remotion [kit](references/kit.md): copy its short starter film. Render a rough sheet of the whole film early and judge the composition there before polishing motion. Do not draw films with Pillow or matplotlib: text, curves and motion come out rough.
+4. **Check.** Inspect every join on close-spaced frames, then the whole film muted ([review passes](references/critique.md)).
+
+[Look](references/look.md) wins wherever another reference disagrees about style, for example on lighting, reflections or texture. The user's brand and requests win over all of them.
+
+Reject your own cut if two beats in a row share a composition, if the subject is a small card on an empty ground, if things pop in and then hold still, or if a scene ends and the next starts from nothing.
+
+For a complex film, [story, visual and direction systems](references/film-systems.md) has further depth. In the picture brief keep one row per beat, linking a viewer question to visible product evidence, layout, camera, movement and a sound cue or intentional silence. Test a key interaction and its result before committing to the full render. For a focused revision, revisit only the affected decisions.
 
 Follow the requested scope. For critique, identify where the viewer loses the action and propose a concrete cut. For a storyboard, stop at the shot plan. For a finished video, continue through rendering and review.
 
-For critique alone, start with [review passes](references/critique.md). After writing the story, define a [visual system](references/visual-systems.md) across opening, action and result. See [Folio](examples/folio/guide.md) for an example with a reproducible artwork generator. Use [art direction](references/art-direction.md) before laying out the keyframes and [motion](references/motion.md) when setting timing. Apply [export review](references/critique.md) before delivery. For a concrete timed example and its limits see [Field Notes](examples/field-notes.md). The example renderer is optional and specific to that fictional product.
+For critique alone, start with [review passes](references/critique.md). After writing the story, define a [visual system](references/visual-systems.md) across opening, action and result. See [Pluck Reflow](examples/pluck-reflow/guide.md) and [拾票](examples/shipiao/guide.md) for films built this way. Use [art direction](references/art-direction.md) before laying out the keyframes and [motion](references/motion.md) when setting timing. Apply [export review](references/critique.md) before delivery. [Folio](examples/folio/guide.md), [Field Notes](examples/field-notes.md) and the first [Pluck](examples/pluck/EDIT.md) are earlier studies. Use them for story and shot notes, not as the visual standard.
 
 ## Write the story before styling
 
@@ -34,7 +45,7 @@ For an unspecified social demo start around 15–20 seconds, using the aspect ra
 
 Write a compact shot list with time range, source, viewer question, action, observable change and the reason for the next shot. Check three stills at likely viewing size before expensive work — the initial state, decisive action and result. Fix framing first.
 
-Use the project's existing renderer. If available, use Remotion for frame-driven UI or HyperFrames for HTML motion. For plain recordings use an available editor such as FFmpeg. Keep content, crop and timing editable separately. Use deterministic timing, wait for fonts and assets, and align pointer contact with the actual state change. Preserve the user's requested audio. Default to silent playback when audio is unspecified.
+Use the project's existing renderer if it has one. Otherwise start from the bundled Remotion [kit](references/kit.md). For plain recordings use an available editor such as FFmpeg. Keep content, crop and timing editable separately. Use deterministic timing, wait for fonts and assets, and align pointer contact with the actual state change. Preserve the user's requested audio. Default to silent playback when audio is unspecified.
 
 Watch the rendered output muted at normal speed. Apply the story check in [review passes](references/critique.md) before polishing motion. Check the frames around contact and cuts for jumps, clipped text, stale states, duplicate cursors and flashes. At phone width, can a viewer identify what changed and where? Hold the result long enough to read once. If delivering multiple ratios, reframe around the action for each. Fix failures and recheck. Only report checks actually performed.
 
