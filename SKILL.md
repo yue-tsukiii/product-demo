@@ -20,7 +20,7 @@ For a complex film, [story, visual and direction systems](references/film-system
 
 Follow the requested scope. For critique, identify where the viewer loses the action and propose a concrete cut. For a storyboard, stop at the shot plan. For a finished video, continue through rendering and review.
 
-For critique alone, start with [review passes](references/critique.md). After writing the story, define a [visual system](references/visual-systems.md) across opening, action and result. See [Pluck Reflow](examples/pluck-reflow/guide.md) and [拾票](examples/shipiao/guide.md) for films built this way. Use [art direction](references/art-direction.md) before laying out the keyframes and [motion](references/motion.md) when setting timing. Apply [export review](references/critique.md) before delivery. [Folio](examples/folio/guide.md), [Field Notes](examples/field-notes.md) and the first [Pluck](examples/pluck/EDIT.md) are earlier studies. Use them for story and shot notes, not as the visual standard.
+For critique alone, start with [review passes](references/critique.md). After writing the story, define a [visual system](references/visual-systems.md) across opening, action and result. See [Pluck Reflow](examples/pluck-reflow/guide.md) and [Pile](examples/pile/guide.md) for films built this way. Use [art direction](references/art-direction.md) before laying out the keyframes and [motion](references/motion.md) when setting timing. Apply [export review](references/critique.md) before delivery. [Folio](examples/folio/guide.md), [Field Notes](examples/field-notes.md) and the first [Pluck](examples/pluck/EDIT.md) are earlier studies. Use them for story and shot notes, not as the visual standard.
 
 ## Write the story before styling
 

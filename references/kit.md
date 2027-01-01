@@ -10,7 +10,7 @@
 | `<Flank>` | Two words that slide out from behind the object and hug it. Draw before the object |
 | `<Drop>` | A word that falls out from under an edge, into the gap something left |
 | `<Handles>`, `<Pointer>`, `<Finger>`, `<Phone>` | Selection frame, a desktop pointer that reads at phone size, a finger for touch screens, a flat phone |
-| `films/shipiao/Receipt.tsx` | Paper that goes from crumpled to flat, with its print following the folds |
+| `films/pile/Receipt.tsx` | Paper that goes from crumpled to flat, with its print following the folds |
 | `useAdvances(word, weight, tracking)` | Real letter widths, so each letter can travel alone and land in place |
 | `films/pluck/layout.ts` | A layout as a function of width and height, interpolated between shapes. This is how to show reflow instead of stretching |
 

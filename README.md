@@ -6,9 +6,9 @@ A skill for turning a product workflow into a short film. Start with a user task
 
 [Watch the 20-second demo](examples/pluck-reflow/Pluck-Reflow.mp4) · [How it was made](examples/pluck-reflow/guide.md) · [Read the skill](SKILL.md)
 
-[![拾票 storyboard](examples/shipiao/sheet.jpg)](examples/shipiao/Shipiao.mp4)
+[![Pile storyboard](examples/pile/sheet.jpg)](examples/pile/Pile.mp4)
 
-A second film, made by an agent that was given only this skill and a short request: [watch 拾票](examples/shipiao/Shipiao.mp4) · [request and notes](examples/shipiao/guide.md)
+A second film, made by an agent that was given only this skill and a short request: [watch Pile](examples/pile/Pile.mp4) · [request and notes](examples/pile/guide.md)
 
 ## Try it
 

@@ -59,8 +59,8 @@ export const Print = ({ b, id, ink }: { b: Bill; id: string; ink: string }) => (
     <text x={150} y={50} fontSize={34} textAnchor="middle">{b.name}</text>
     <path d="M20 70H280M20 158H280" stroke={ink} strokeWidth={3} strokeDasharray="8 6" />
     {b.lines.map(([l, r], i) => <g key={i} fontSize={21}><text x={20} y={104 + i * 33}>{l}</text><text x={280} y={104 + i * 33} textAnchor="end">{r}</text></g>)}
-    <text x={20} y={190} fontSize={21}>合计</text>
-    <text x={150} y={264} fontSize={64} textAnchor="middle" style={{ letterSpacing: "-0.045em" }}>¥{money(b.amt)}</text>
+    <text x={20} y={190} fontSize={21}>Total</text>
+    <text x={150} y={264} fontSize={64} textAnchor="middle" style={{ letterSpacing: "-0.045em" }}>${money(b.amt)}</text>
     {[...Array(34)].map((_, i) => <rect key={i} x={22 + i * 7.6} y={286} width={[2, 5, 3, 2, 4][(i * 7 + b.amt) % 5 | 0] || 3} height={34} />)}
   </g>
 );
