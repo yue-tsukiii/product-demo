@@ -1,24 +1,22 @@
 # Pluck · Reflow
 
-虚构的排版工具，画面和操作都是代码模拟的。故事和第一版 Pluck 相同：海报定了，要再出方图和竖图，直接裁会丢日期、切断标题，重新排版以后都在。
+A fictional layout tool. Every picture and interaction is simulated in code. The story is the same as the first Pluck film: the poster is finished, then it is needed as a square and a vertical. Cropping loses the date and cuts the title. Reflowing keeps both.
 
-| 时间 | 占满画面的是什么 | 怎么动 | 带到下一段的东西 |
+| Time | What fills the frame | How it moves | What carries over |
 |---|---|---|---|
-| 0–2.6 秒 | 花心，然后整张海报 | 从花心一直拉远，字从下面升上来 | 海报 |
-| 2.6–4 秒 | 海报，两边是「海报 / 定了」 | 海报收成 4:5，字从背后滑出来 | 海报 |
-| 4–7.9 秒 | 被裁掉的那条边 | 裁下的纸片掉下去，镜头推到缺口，缺口里掉出「日期没了」 | 裁坏的海报 |
-| 7.9–9.6 秒 | 按钮「重新排版」 | 海报缩成按钮，海报上的花变成按钮图标，按下后铺满全屏 | 花 |
-| 9.6–12 秒 | 花和散开的字 | 字母、日期绕着花转，再收回来拼成方图 | 画板 |
-| 12–16 秒 | 一块画板 | 被拖成 1:1、16:9、9:16，字和花边拖边重排 | 9:16 画板 |
-| 16–18 秒 | 两台手机 | 画板长出手机外壳，另一台滑进来 | 海报 |
-| 18–20 秒 | 花和 Pluck | 海报铺满全屏，Flora 逐个字母翻成 Pluck，l 不动 | |
+| 0–2.6 s | The centre of a flower, then the whole poster | One pull back from the centre while the letters rise from below | The poster |
+| 2.6–4 s | The poster, with “Poster / done” on either side | It shrinks to 4:5 and the words slide out from behind it | The poster |
+| 4–7.9 s | The edge that was cropped off | The strip falls, the camera pushes into the gap, and “Date gone” drops out of it | The damaged poster |
+| 7.9–9.6 s | The “Reflow” button | The poster shrinks into the button, its flower becomes the icon, and the press floods the frame | The flower |
+| 9.6–12 s | The flower and the loose letters | Letters and date circle the flower, then settle into a square | The artboard |
+| 12–16 s | One artboard | Dragged to 1:1, 16:9 and 9:16 while everything on it rearranges | The 9:16 artboard |
+| 16–18 s | Two phones | The artboard grows a phone around itself and the second phone slides in | The poster |
+| 18–20 s | The flower and “Pluck” | The poster fills the frame and “Flora” rolls into “Pluck” letter by letter. The l stays still | |
 
-颜色只有四种：粉 `#FFBFDC`、橘红 `#FF4718`（花瓣暗部 `#D9270B`）、酒红 `#2C0716`、白。每次换底色都对应故事换了状态。节拍按配乐走，每 0.5 秒一拍。
+Four colours: pink `#FFBFDC`, tomato `#FF4718` (petal shade `#D9270B`), wine `#2C0716` and white. The ground only changes when the story changes state. Cuts and entrances follow the score, one beat every 0.5 s.
 
-复现：在 `kit/` 里运行 `npm install`，然后
+To render it, run `npm install` in `kit/`, then
 
 ```sh
 npx remotion render src/index.ts Pluck out/pluck.mp4
 ```
-
-中文用系统里的粗黑体（macOS 是兰亭黑特黑，其他系统找思源黑体），没有随包附带，换了系统字形会不一样。

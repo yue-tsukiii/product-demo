@@ -67,8 +67,8 @@ const Pieces = ({ p, adv, fill, rot, bloom = 1, roll, word = "Flora", to }: { p:
     </g>
     <Flower x={p.flower.x} y={p.flower.y} r={p.flower.s} rot={rot} bloom={bloom} c={FL} />
     <g fill={fill} style={{ fontFamily: CJK, fontWeight: 750, letterSpacing: "-0.03em" }}>
-      <text x={p.label.x} y={p.label.y} fontSize={p.label.s} transform={`rotate(${p.label.r ?? 0} ${p.label.x} ${p.label.y})`}>城南花展</text>
-      <text x={p.date.x} y={p.date.y} fontSize={p.date.s} transform={`rotate(${p.date.r ?? 0} ${p.date.x} ${p.date.y})`}>6.12–18</text>
+      <text x={p.label.x} y={p.label.y} fontSize={p.label.s} transform={`rotate(${p.label.r ?? 0} ${p.label.x} ${p.label.y})`}>City Park</text>
+      <text x={p.date.x} y={p.date.y} fontSize={p.date.s} transform={`rotate(${p.date.r ?? 0} ${p.date.x} ${p.date.y})`}>June 12</text>
     </g>
   </g>
 );
@@ -104,12 +104,13 @@ const Scene = ({ t, adv, advTo }: { t: number; adv: number[]; advTo: number[] })
       <g>
         <rect width={W} height={H} fill={C.white} />
         <g transform={`translate(960 540) scale(${k0.z}) translate(${-k0.x} ${-k0.y})`}>
-        <Flank rect={kept} left="海报" right="定了" p={span(t, 3.0, 4.15)} size={150} fill={C.ink} />
-        <Flank rect={kept} left="裁成" right="方图" p={span(t, 4.05, 4.95)} size={150} fill={C.ink} />
-        <Flank rect={kept} left="裁成" right="竖图" p={span(t, 6.1, 7.0)} size={150} fill={C.ink} />
-        <Drop x={960} edge={kept.cy + kept.h / 2} p={span(t, 4.85, 5.95, 0.6)} size={148} fill={C.tomato}>日期没了</Drop>
-        <g fill={C.tomato} style={{ fontFamily: CJK, fontWeight: 900, letterSpacing: "-0.03em" }}>
-          {t > 6.9 && ["标题", "断了"].map((w, i) => <text key={w} x={mix(kept.cx - kept.w / 2 + 40, kept.cx - kept.w / 2 - 36, span(t, 6.95 + i * 0.1, 7.92))} y={385 + i * 165} textAnchor="end" fontSize={160}>{w}</text>)}
+        <Flank rect={kept} left="Poster" right="done" p={span(t, 3.0, 4.15)} size={150} fill={C.ink} />
+        <Flank rect={kept} left="Crop to" right="square" p={span(t, 4.05, 4.95)} size={136} fill={C.ink} />
+        <Flank rect={kept} left="Crop to" right="tall" p={span(t, 6.1, 6.92)} size={136} fill={C.ink} />
+        <Drop x={960} edge={kept.cy + kept.h / 2} p={span(t, 4.85, 5.95, 0.6)} size={148} fill={C.tomato}>Date gone</Drop>
+        <clipPath id="leftof"><rect x={-2000} y={-500} width={2000 + kept.cx - kept.w / 2} height={2000} /></clipPath>
+        <g clipPath="url(#leftof)" fill={C.tomato} style={{ fontFamily: CJK, fontWeight: 900, letterSpacing: "-0.03em" }}>
+          {t > 6.9 && ["Title", "cut off"].map((w, i) => <text key={w} x={mix(kept.cx - kept.w / 2 + 500, kept.cx - kept.w / 2 - 36, span(t, 6.95 + i * 0.1, 7.92))} y={385 + i * 150} textAnchor="end" fontSize={142}>{w}</text>)}
         </g>
         <clipPath id="kept"><rect x={kept.cx - kept.w / 2} y={kept.cy - kept.h / 2} width={kept.w} height={kept.h} /></clipPath>
         <g clipPath="url(#kept)">{poster}</g>
@@ -148,7 +149,7 @@ const Scene = ({ t, adv, advTo }: { t: number; adv: number[]; advTo: number[] })
       letters: home.letters.map((l, i) => free(core, i, l)),
       flower: mixP(mixP(fl0, { x: 960, y: 540, s: 262 }, seg(t, 9.05, 9.8, inOut)), home.flower, k(1)),
       date: mixP(mixP({ ...core, r: 0 }, ring(4, 120, 3.9, -5), e(3)), home.date, k(3)),
-      label: mixP(mixP({ ...core, r: 0 }, ring(0, 104, 3.9, 4), e(2)), home.label, k(2)),
+      label: mixP(mixP({ ...core, r: 0 }, ring(0, 96, 4.6, 4), e(2)), home.label, k(2)),
     };
     const r = seg(t, 11.55, 12.05, inOut), on = t > 9.2;
     const col = interpolateColors(r, [0.35, 0.8], [C.pink, C.ink]);
@@ -161,7 +162,7 @@ const Scene = ({ t, adv, advTo }: { t: number; adv: number[]; advTo: number[] })
         {m < 1 && <g clipPath="url(#pill)" fill={C.ink} style={{ fontFamily: LATIN, fontWeight: 800 }}>{old.letters.map((q, i) => { const a = scr(q); return <text key={i} x={a.x} y={a.y - 900 * m} fontSize={a.s}>{"Flora"[i]}</text>; })}</g>}
         {t > 8.4 && (!on || grow < 1) ? (
           <g style={{ fontFamily: CJK, fontWeight: 800, letterSpacing: "-0.01em" }} fill={C.pink} clipPath="url(#pill)">
-            <text x={960 - 245 + 2000 * seg(t, 9.05, 9.4, leave)} y={y + 62 + 330 * (1 - seg(t, 8.42, 8.9))} fontSize={176}>重新排版</text>
+            <text x={960 - 245 + 2000 * seg(t, 9.05, 9.4, leave)} y={y + 75 + 330 * (1 - seg(t, 8.42, 8.9))} fontSize={212}>Reflow</text>
           </g>
         ) : null}
         <rect x={960 - 360 * r} y={540 - 360 * r} width={720 * r} height={720 * r} fill={C.pink} />
@@ -198,21 +199,21 @@ const Scene = ({ t, adv, advTo }: { t: number; adv: number[]; advTo: number[] })
     return (
       <g>
         <rect width={W} height={H} fill={C.ink} />
-        <Flank rect={b} left="1:1" right="日期在" p={span(t, 12.05, 13.15)} size={132} fill={C.pink} />
-        <Flank rect={b} left="16:9" right="标题在" p={span(t, 13.4, 14.65)} size={100} gap={36} fill={C.pink} />
-        <Flank rect={b} left="9:16" right="都在" p={span(t, 14.95, 16.0)} size={170} fill={C.pink} />
+        <Flank rect={b} left="1:1" right="date fits" p={span(t, 12.05, 13.15)} size={126} fill={C.pink} />
+        <Flank rect={b} left="16:9" right="title fits" p={span(t, 13.4, 14.65)} size={80} gap={36} fill={C.pink} />
+        <Flank rect={b} left="9:16" right="all fits" p={span(t, 14.95, 16.0)} size={170} fill={C.pink} />
         <rect y={mix(H, 0, up)} width={W} height={H + 10} fill={C.tomato} />
-        {ph2 > 0 && <Flank rect={pair} left="今天" right="就能发" p={span(t, 16.55, 18.2, 0.6)} size={122} gap={44} fill={C.ink} />}
+        {ph2 > 0 && <Flank rect={pair} left="Ready" right="to post" p={span(t, 16.55, 18.2, 0.6)} size={112} gap={44} fill={C.ink} />}
         {ph2 > 0 && t < 18.8 && (
           <Phone cx={cx2} cy={540} w={462} h={940}>
             <g style={{ fontFamily: CJK, fontWeight: 700 }} fill={C.ink}>
               <Flower x={cx2 - 178} y={225} r={34} rot={rot} c={FL} />
-              <text x={cx2 - 130} y={238} fontSize={36}>城南花展</text>
+              <text x={cx2 - 130} y={238} fontSize={36}>City Park</text>
             </g>
             <clipPath id="post"><rect x={sq.cx - 231} y={sq.cy - 231} width={462} height={462} /></clipPath>
             <g clipPath="url(#post)"><rect x={sq.cx - 231} y={sq.cy - 231} width={462} height={462} fill={C.pink} /><Pieces p={post} adv={adv} fill={C.ink} rot={rot} /></g>
             <path transform={`translate(${cx2 - 176} 796) scale(${1.15 + 0.35 * Math.sin(Math.PI * like)})`} d="M0 24 C -34 0 -30 -26 -13 -26 C -5 -26 0 -19 0 -15 C 0 -19 5 -26 13 -26 C 30 -26 34 0 0 24 Z" fill={like > 0.02 ? C.tomato : "none"} stroke={like > 0.02 ? C.tomato : C.ink} strokeWidth={5} />
-            <g style={{ fontFamily: CJK, fontWeight: 700 }} fill={C.ink}><text x={cx2 - 126} y={809} fontSize={36}>{like > 0.3 ? "1,205" : "1,204"}</text><text x={cx2 - 206} y={880} fontSize={34}>6 月 12 日，花都开了</text></g>
+            <g style={{ fontFamily: CJK, fontWeight: 700 }} fill={C.ink}><text x={cx2 - 126} y={809} fontSize={36}>{like > 0.3 ? "1,205" : "1,204"}</text><text x={cx2 - 206} y={880} fontSize={34}>June 12, all in bloom</text></g>
           </Phone>
         )}
         {ph > 0 && t < 18.8 && <Phone cx={t > 17 ? 690 : b.cx} cy={540} w={Math.min(b.w, t > 17 ? 462 : 999)} h={t > 17 ? 940 : b.h + 119 * ph} screen={C.pink} />}

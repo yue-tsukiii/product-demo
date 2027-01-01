@@ -27,14 +27,14 @@ export const StarterFilm = () => {
     <AbsoluteFill>
       <svg width={1920} height={1080}>
         <rect width={1920} height={1080} fill={C.ground} />
-        <Flank rect={card} left="一件" right="东西" p={span(t, 1.1, 2.75)} size={190} fill={C.hot} />
+        <Flank rect={card} left="One" right="thing" p={span(t, 1.1, 2.75)} size={190} fill={C.hot} />
         <g transform={`translate(${card.cx} ${card.cy}) scale(${1 - 0.05 * press})`}>
           <rect x={-card.w / 2} y={-card.h / 2} width={card.w} height={card.h} rx={mix(40, 160, isButton)} fill={C.card} />
           <circle cx={mix(0, -380, isButton) * (1 - seg(t, 4.05, 4.7, inOut))} r={mark} fill={C.hot} />
-          {t > 3 && <text x={-240 + 2200 * seg(t, 4.0, 4.4, leave)} y={56} fontSize={160} fill={C.ink} opacity={seg(t, 3.0, 3.2)} style={{ fontFamily: CJK }}>开始做</text>}
+          {t > 3 && <text x={-240 + 2200 * seg(t, 4.0, 4.4, leave)} y={56} fontSize={160} fill={C.ink} opacity={seg(t, 3.0, 3.2)} style={{ fontFamily: CJK, fontWeight: 800, letterSpacing: "-0.03em" }}>Start</text>}
         </g>
         {t > 3.2 && t < 4.6 && <Finger x={tip.x} y={tip.y} press={press} />}
-        {t > 4.6 && <text x={960} y={960 + 300 * (1 - seg(t, 4.6, 5.2))} fontSize={150} textAnchor="middle" fill={C.ink} style={{ fontFamily: CJK }}>换成你的</text>}
+        {t > 4.6 && <text x={960} y={960 + 300 * (1 - seg(t, 4.6, 5.2))} fontSize={150} textAnchor="middle" fill={C.ink} style={{ fontFamily: CJK, fontWeight: 800, letterSpacing: "-0.03em" }}>Make it yours</text>}
       </svg>
     </AbsoluteFill>
   );
